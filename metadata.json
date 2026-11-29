@@ -1,0 +1,6 @@
+{
+  "name": "Teachlora AI Prompt Generator Ultimate 2027",
+  "description": "Dynamic deterministic AI prompt generator and 500-template educational resource studio for teachers, publishers, students, and homeschooling families.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
